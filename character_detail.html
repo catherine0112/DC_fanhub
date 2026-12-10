@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Batman Profile</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html" class="active">CHARACTERS</a>
+          <a href="movies.html">MOVIES</a>
+          <a href="forum.html">FORUM</a>
+          <a href="create.html">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <a href="characters.html" class="button_search" title="Search characters" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </a>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap breadcrumb">
+      <a href="trang_chu.html">Home</a> &rsaquo;
+      <a href="characters.html">Characters</a> &rsaquo;
+      <span>Batman</span>
+    </div>
+
+
+    <section class="wrap detail_layout">
+      <div class="detail_side">
+        <img class="poster" src="assets/images/characters/batman2.jpg" alt="Batman">
+        <a href="forum.html" class="btn btn_red btn_full">DISCUSS ON THE FORUM</a>
+      </div>
+
+      <div class="detail_main">
+        <div class="pill_row">
+          <span class="pill pill_active">Bat-Family</span>
+          <span class="pill">Hero</span>
+          <span class="pill">Comics</span>
+        </div>
+
+        <h1 class="detail_title">BATMAN</h1>
+
+        <p class="rating_row">
+          Fan rating: <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.8/5 (1.2K votes)
+        </p>
+
+        <div class="meta_grid">
+          <span class="meta_label">REAL NAME</span>
+          <span>Bruce Wayne</span>
+          <span class="meta_label">OCCUPATION</span>
+          <span>Billionaire, philanthropist</span>
+          <span class="meta_label">ABILITIES</span>
+          <span>Detective intellect, martial arts, technology</span>
+          <span class="meta_label">FIRST APPEARANCE</span>
+          <span>Detective Comics #27 (1939)</span>
+          <span class="meta_label">BASE</span>
+          <span>Gotham City</span>
+        </div>
+
+        <div class="bubble bubble_full">
+          <strong>Biography:</strong> After witnessing the murder of his parents as a child, Bruce Wayne trains his mind and body to the peak of human potential to protect Gotham City as the Dark Knight.
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h2 class="title">GALLERY</h2>
+      </div>
+      <div class="gallery_grid">
+        <img class="gallery_video" src="assets/images/characters/batman.jpg" alt="Batman Featured Preview">
+        <img class="square" src="assets/images/characters/batman detail.jpg" alt="Batman swinging over Gotham">
+        <img class="square" src="assets/images/characters/batman detail2.jpg" alt="Batman and Batmobile under Bat-Signal">
+        <img class="square" src="assets/images/characters/batman detail3.jpg" alt="Batman riding Batcycle">
+      </div>
+    </section>
+
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h2 class="title">APPEARS IN</h2>
+      </div>
+      <div class="grid_4">
+        <a href="movies.html" class="card">
+          <img class="poster" src="assets/images/movies/The Dark Knight.jpg" alt="The Dark Knight">
+          <h3 class="cap">THE DARK KNIGHT</h3>
+          <span class="sub">2008 &middot; Movie</span>
+        </a>
+        <a href="movies.html" class="card">
+          <img class="poster" src="assets/images/movies/The Batman - 2022.jpg" alt="The Batman">
+          <h3 class="cap">THE BATMAN</h3>
+          <span class="sub">2022 &middot; Movie</span>
+        </a>
+        <a href="movies.html" class="card">
+          <img class="poster" src="assets/images/movies/batman year one.jpg" alt="Batman: Year One">
+          <h3 class="cap">BATMAN: YEAR ONE</h3>
+          <span class="sub">Comics</span>
+        </a>
+        <a href="movies.html" class="card">
+          <img class="poster" src="assets/images/movies/batman the animated series.jpg" alt="Batman: The Animated Series">
+          <h3 class="cap">BATMAN: THE ANIMATED SERIES</h3>
+          <span class="sub">Animation</span>
+        </a>
+      </div>
+    </section>
+
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h2 class="title">COMMENTS</h2>
+      </div>
+      <div class="comment_stack">
+        <div class="bubble bubble_full">
+          <strong>Member A</strong><br>
+          My favorite character!
+        </div>
+        <div class="bubble bubble_full">
+          <strong>Member B</strong><br>
+          Can anyone tell me which series to read first?
+        </div>
+        <div class="bubble bubble_full">
+          <strong>Member C</strong><br>
+          Batman: Year One and The Long Halloween are great starting points!
+        </div>
+        <form class="panel comment_form" action="#" method="post">
+          <input type="text" class="comic_input" placeholder="Write a comment..." aria-label="Write a comment" required>
+          <button type="submit" class="btn">SEND</button>
+        </form>
+      </div>
+    </section>
+
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h2 class="title">YOU MAY ALSO LIKE</h2>
+      </div>
+      <div class="grid_4">
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/nightwing.jpg" alt="Nightwing">
+          <h3 class="cap">NIGHTWING</h3>
+          <span class="sub">Bat-Family</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/robin.jpg" alt="Robin">
+          <h3 class="cap">ROBIN</h3>
+          <span class="sub">Bat-Family</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/catwoman.jpg" alt="Catwoman">
+          <h3 class="cap">CATWOMAN</h3>
+          <span class="sub">Gotham City</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/The Joker.jpg" alt="Joker">
+          <h3 class="cap">JOKER</h3>
+          <span class="sub">Villain</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Contact &amp; Rules</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html">CHARACTERS</a>
+          <a href="movies.html">MOVIES</a>
+          <a href="forum.html">FORUM</a>
+          <a href="create.html">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <a href="characters.html" class="button_search" title="Search characters" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </a>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap section">
+      <div class="section_head">
+        <h1 class="title">CONTACT &amp; RULES</h1>
+      </div>
+
+      <div class="contact_layout">
+
+        <form class="panel form_stack" id="contact-form" action="#" method="post">
+          <div>
+            <span class="field_label">TOPIC</span>
+            <div class="topic_pills">
+              <input type="radio" id="topic-feedback" name="topic" value="feedback" class="topic_radio" checked>
+              <label for="topic-feedback" class="pill">Feedback</label>
+
+              <input type="radio" id="topic-report" name="topic" value="report" class="topic_radio">
+              <label for="topic-report" class="pill">Report a violation</label>
+
+              <input type="radio" id="topic-copyright" name="topic" value="copyright" class="topic_radio">
+              <label for="topic-copyright" class="pill">Copyright takedown</label>
+
+              <input type="radio" id="topic-other" name="topic" value="other" class="topic_radio">
+              <label for="topic-other" class="pill">Other</label>
+            </div>
+          </div>
+
+          <div>
+            <label for="full-name" class="field_label">FULL NAME</label>
+            <input type="text" id="full-name" name="full_name" class="comic_input" placeholder="Enter your name..." required>
+          </div>
+
+          <div>
+            <label for="email" class="field_label">EMAIL</label>
+            <input type="email" id="email" name="email" class="comic_input" placeholder="Enter your email..." required>
+          </div>
+
+          <div>
+            <label for="message" class="field_label">MESSAGE</label>
+            <textarea id="message" name="message" rows="5" class="comic_textarea" placeholder="Enter your message..." required></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn_red">SEND</button>
+          </div>
+        </form>
+
+
+        <div class="forum_sidebar">
+          <div class="panel sidebar_box" id="rules">
+            <h3>COMMUNITY RULES</h3>
+            <ol class="rules_list">
+              <li>Respect other members</li>
+              <li>Mark spoilers with [Spoiler]</li>
+              <li>No copyright-infringing content</li>
+              <li>No hate speech or harassment</li>
+              <li>Credit the original artist when sharing</li>
+            </ol>
+          </div>
+
+          <div class="panel panel_yellow sidebar_box">
+            <h3>COPYRIGHT NOTICE</h3>
+            <p>
+              DC and related characters are trademarks of their respective owners. This is a fan site, non-commercial and not officially affiliated. Infringing content will be removed on request: contact@dcfanhub.example.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h2 class="title">FAQ</h2>
+      </div>
+      <div class="comment_stack">
+        <div class="bubble bubble_full">
+          <strong>Is this an official DC website?</strong><br>
+          No. This is a fan site and non-commercial.
+        </div>
+        <div class="bubble bubble_full">
+          <strong>Can I post my own fan art?</strong><br>
+          Yes, go to Create and click Post Artwork.
+        </div>
+        <div class="bubble bubble_full">
+          <strong>How do I report violating content?</strong><br>
+          Use the Report button or the form above.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>

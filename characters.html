@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Characters</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html" class="active">CHARACTERS</a>
+          <a href="movies.html">MOVIES</a>
+          <a href="forum.html">FORUM</a>
+          <a href="create.html">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <form action="#heroes" method="get">
+          <input type="search" class="header_search_input" placeholder="Search characters..." aria-label="Search characters">
+        </form>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="wrap">
+      <div class="page_banner">
+        <h1>EXPLORE THE DC CHARACTER UNIVERSE</h1>
+        <div class="pill_row">
+          <a href="#top" class="pill pill_active">All</a>
+          <a href="#heroes" class="pill">Justice League</a>
+          <a href="#villains" class="pill">Villains</a>
+          <a href="#quick-reference" class="pill">Stats Table</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap section" id="spotlight">
+      <div class="section_head">
+        <h2 class="title">SPOTLIGHT</h2>
+      </div>
+      <div class="split_panel">
+        <div class="spot_frame">
+          <span class="badge_red">JUSTICE LEAGUE</span>
+          <img class="spot_img" src="assets/images/characters/batman.jpg" alt="The Batman">
+        </div>
+        <div class="panel spot_info">
+          <div>
+            <h2>THE BATMAN</h2>
+            <p class="sub">Bruce Wayne</p>
+          </div>
+          <p class="bubble bubble_full">
+            Billionaire Bruce Wayne protects Gotham City as the Dark Knight, relying on intellect, training and technology instead of superpowers.
+          </p>
+          <div class="meta_grid">
+            <span class="meta_label">BASE</span>
+            <span>Gotham City</span>
+            <span class="meta_label">ABILITIES</span>
+            <span>Martial arts, detective skills</span>
+          </div>
+          <div>
+            <div class="stat_item">
+              <div class="stat_head">
+                <span>Intelligence</span>
+                <span>95%</span>
+              </div>
+              <div class="stat_track">
+                <div class="stat_fill" style="width: 95%;"></div>
+              </div>
+            </div>
+            <div class="stat_item">
+              <div class="stat_head">
+                <span>Combat</span>
+                <span>90%</span>
+              </div>
+              <div class="stat_track">
+                <div class="stat_fill" style="width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <a href="character_detail.html" class="btn btn_red">VIEW PROFILE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap section" id="heroes">
+      <div class="section_head">
+        <h2 class="title title_blue">HEROES</h2>
+      </div>
+      <div class="grid_5">
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/batman2.jpg" alt="Batman">
+          <h3 class="cap">BATMAN</h3>
+          <span class="sub">Bat-Family</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/superman.jpg" alt="Superman">
+          <h3 class="cap">SUPERMAN</h3>
+          <span class="sub">Justice League</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/Wonder Woman.jpg" alt="Wonder Woman">
+          <h3 class="cap">WONDER WOMAN</h3>
+          <span class="sub">Justice League</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/aquaman.jpg" alt="Aquaman">
+          <h3 class="cap">AQUAMAN</h3>
+          <span class="sub">Justice League</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/flash.jpg" alt="The Flash">
+          <h3 class="cap">THE FLASH</h3>
+          <span class="sub">Justice League</span>
+        </a>
+      </div>
+    </section>
+
+
+    <section class="wrap section" id="villains">
+      <div class="section_head">
+        <h2 class="title title_red">VILLAINS</h2>
+      </div>
+      <div class="grid_5">
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/The Joker.jpg" alt="Joker">
+          <h3 class="cap">JOKER</h3>
+          <span class="sub">Arch-nemesis of Batman</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/Lex Luthor.jpg" alt="Lex Luthor">
+          <h3 class="cap">LEX LUTHOR</h3>
+          <span class="sub">Enemy of Superman</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/harley quinn.jpg" alt="Harley Quinn">
+          <h3 class="cap">HARLEY QUINN</h3>
+          <span class="sub">Suicide Squad</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/Deathstroke.jpg" alt="Deathstroke">
+          <h3 class="cap">DEATHSTROKE</h3>
+          <span class="sub">Mercenary</span>
+        </a>
+        <a href="character_detail.html" class="card">
+          <img class="poster" src="assets/images/characters/Bane.jpg" alt="Bane">
+          <h3 class="cap">BANE</h3>
+          <span class="sub">Enemy of Batman</span>
+        </a>
+      </div>
+    </section>
+
+
+    <section class="wrap section" id="quick-reference">
+      <div class="section_head">
+        <h2 class="title">QUICK REFERENCE</h2>
+      </div>
+      <div class="table_wrap">
+        <table class="table_comic">
+          <thead>
+            <tr>
+              <th>CHARACTER</th>
+              <th>REAL NAME</th>
+              <th>BASE</th>
+              <th>FEATURED MOVIES</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BATMAN</td>
+              <td>Bruce Wayne</td>
+              <td>Gotham City</td>
+              <td>The Batman, The Dark Knight</td>
+            </tr>
+            <tr>
+              <td>SUPERMAN</td>
+              <td>Clark Kent</td>
+              <td>Metropolis</td>
+              <td>Man of Steel</td>
+            </tr>
+            <tr>
+              <td>WONDER WOMAN</td>
+              <td>Diana Prince</td>
+              <td>Themyscira</td>
+              <td>Wonder Woman</td>
+            </tr>
+            <tr>
+              <td>AQUAMAN</td>
+              <td>Arthur Curry</td>
+              <td>Atlantis</td>
+              <td>Aquaman</td>
+            </tr>
+            <tr>
+              <td>THE FLASH</td>
+              <td>Barry Allen</td>
+              <td>Central City</td>
+              <td>The Flash</td>
+            </tr>
+            <tr>
+              <td>JOKER</td>
+              <td>Varies by story</td>
+              <td>Gotham City</td>
+              <td>The Dark Knight, Joker</td>
+            </tr>
+            <tr>
+              <td>LEX LUTHOR</td>
+              <td>Lex Luthor</td>
+              <td>Metropolis</td>
+              <td>Batman v Superman: Dawn of Justice</td>
+            </tr>
+            <tr>
+              <td>HARLEY QUINN</td>
+              <td>Harleen Quinzel</td>
+              <td>Gotham City</td>
+              <td>Suicide Squad, Birds of Prey</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>

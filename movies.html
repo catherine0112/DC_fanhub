@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Movies</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html">CHARACTERS</a>
+          <a href="movies.html" class="active">MOVIES</a>
+          <a href="forum.html">FORUM</a>
+          <a href="create.html">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <a href="characters.html" class="button_search" title="Search characters" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </a>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="wrap section">
+      <div class="section_head">
+        <h1 class="title">MOVIES</h1>
+        <div class="pill_row">
+          <a href="characters.html" class="pill">Characters</a>
+          <a href="movies.html" class="pill pill_active">Movies</a>
+        </div>
+      </div>
+
+      <div class="panel feature_panel">
+        <img class="feature_media" src="assets/images/movies/The Batman - 2022.jpg" alt="The Batman">
+        <div class="feature_card_body">
+          <span class="badge_red">MOVIE OF THE MONTH</span>
+          <h2>THE BATMAN</h2>
+          <p class="sub">2022 &middot; Live-action &middot; &#9733; 7.8/10 &middot; 176 min</p>
+          <p class="bubble bubble_full">When a sadistic killer targets Gotham's political elite, Batman uncovers hidden corruption that connects his own family to the city's underworld.</p>
+          <div class="btn_row">
+            <a href="#movie-grid" class="btn">VIEW DETAILS</a>
+            <a href="#movie-grid" class="btn btn_red">WATCH TRAILER</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="wrap" id="movie-grid">
+      <div class="filter_bar">
+        <div class="pill_row">
+          <a href="#movie-grid" class="pill pill_active">All</a>
+          <a href="#movie-grid" class="pill">Live-action</a>
+          <a href="#featured-animation" class="pill">Animation</a>
+          <a href="#movie-grid" class="pill">Series</a>
+        </div>
+        <div class="select_group">
+          <select class="comic_select" aria-label="Filter by universe">
+            <option>Universe: All</option>
+            <option>DCU</option>
+            <option>Elseworlds</option>
+            <option>The Dark Knight Trilogy</option>
+          </select>
+          <select class="comic_select" aria-label="Filter by year">
+            <option>Year: All</option>
+            <option>2020s</option>
+            <option>2010s</option>
+            <option>2000s</option>
+          </select>
+          <select class="comic_select" aria-label="Sort movies">
+            <option>Sort: Newest</option>
+            <option>Sort: Highest Rated</option>
+            <option>Sort: A-Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid_5">
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/The Dark Knight.jpg" alt="The Dark Knight">
+          <h3 class="cap">THE DARK KNIGHT</h3>
+          <span class="sub">2008 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/manofsteel.jpg" alt="Man of Steel">
+          <h3 class="cap">MAN OF STEEL</h3>
+          <span class="sub">2013 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/Wonder Woman (2017,MOVIE).jpg" alt="Wonder Woman">
+          <h3 class="cap">WONDER WOMAN</h3>
+          <span class="sub">2017 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/joker.jpg" alt="Joker">
+          <h3 class="cap">JOKER</h3>
+          <span class="sub">2019 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/The Batman - 2022.jpg" alt="The Batman">
+          <h3 class="cap">THE BATMAN</h3>
+          <span class="sub">2022 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/Batman Begins 2005.jpg" alt="Batman Begins">
+          <h3 class="cap">BATMAN BEGINS</h3>
+          <span class="sub">2005 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/aquaman.jpg" alt="Aquaman">
+          <h3 class="cap">AQUAMAN</h3>
+          <span class="sub">2018 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/shazam.jpg" alt="Shazam!">
+          <h3 class="cap">SHAZAM!</h3>
+          <span class="sub">2019 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/Justice League.jpg" alt="Justice League">
+          <h3 class="cap">JUSTICE LEAGUE</h3>
+          <span class="sub">2017 &middot; Live-action</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/the flash.jpg" alt="The Flash">
+          <h3 class="cap">THE FLASH</h3>
+          <span class="sub">2023 &middot; Live-action</span>
+        </a>
+      </div>
+
+      <nav class="pagination" aria-label="Movie pages">
+        <a href="#" class="page_btn">&lsaquo;</a>
+        <a href="#" class="page_btn page_active">1</a>
+        <a href="#" class="page_btn">2</a>
+        <a href="#" class="page_btn">3</a>
+        <a href="#" class="page_btn">&rsaquo;</a>
+      </nav>
+    </section>
+
+
+    <section class="wrap section" id="featured-animation">
+      <div class="section_head">
+        <h2 class="title">FEATURED ANIMATION</h2>
+      </div>
+      <div class="grid_4">
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/batman the mask of the phantasm.jpg" alt="Batman: Mask of the Phantasm">
+          <h3 class="cap">BATMAN: MASK OF THE PHANTASM</h3>
+          <span class="sub">1993 &middot; Animation</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/Batman_ The Killing Joke.jpg" alt="Batman: The Killing Joke">
+          <h3 class="cap">BATMAN: THE KILLING JOKE</h3>
+          <span class="sub">2016 &middot; Animation</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/Teen Titans GO! To The Movies (2018)___.jpg" alt="Teen Titans Go! To the Movies">
+          <h3 class="cap">TEEN TITANS GO! TO THE MOVIES</h3>
+          <span class="sub">2018 &middot; Animation</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/movies/superman red son.jpg" alt="Superman: Red Son">
+          <h3 class="cap">SUPERMAN: RED SON</h3>
+          <span class="sub">2020 &middot; Animation</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>

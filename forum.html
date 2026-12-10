@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Forum</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html">CHARACTERS</a>
+          <a href="movies.html">MOVIES</a>
+          <a href="forum.html" class="active">FORUM</a>
+          <a href="create.html">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <a href="characters.html" class="button_search" title="Search characters" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </a>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap section">
+      <div class="section_head">
+        <h1 class="title">FORUM</h1>
+        <a href="#" class="btn btn_red">+ NEW TOPIC</a>
+      </div>
+
+      <div class="pill_row" style="margin-bottom: 24px;">
+        <a href="#" class="pill pill_active">All</a>
+        <a href="#" class="pill">General Discussion</a>
+        <a href="#" class="pill">Comics</a>
+        <a href="#" class="pill">Movies &amp; TV</a>
+        <a href="#" class="pill">Games</a>
+        <a href="#" class="pill">News</a>
+        <a href="#" class="pill">Newcomer Q&amp;A</a>
+      </div>
+
+      <div class="forum_layout">
+      
+        <div>
+          <div class="forum_list_header">
+            <span>TOPIC</span>
+            <span>REPLIES</span>
+            <span>VIEWS</span>
+            <span>ACTIVITY</span>
+          </div>
+
+          <div class="forum_rows">
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">
+                  <span class="badge_red">PINNED</span>
+                  <span>Community rules and how to tag spoilers</span>
+                </div>
+                <span class="sub">Announcement &middot; by AdminWayne</span>
+              </div>
+              <span class="forum_stat">12</span>
+              <span class="forum_stat">3.4K</span>
+              <span class="forum_stat">1 day ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">
+                  <span class="badge_red">PINNED</span>
+                  <span>Guide for new members</span>
+                </div>
+                <span class="sub">Newcomer Q&amp;A &middot; by AlfredMod</span>
+              </div>
+              <span class="forum_stat">48</span>
+              <span class="forum_stat">8.1K</span>
+              <span class="forum_stat">2 days ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">Which Batman movie is the best of all time?</div>
+                <span class="sub">Movies &amp; TV &middot; by BruceFan</span>
+              </div>
+              <span class="forum_stat">156</span>
+              <span class="forum_stat">4.2K</span>
+              <span class="forum_stat">10 minutes ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">New here: which comic should I read first?</div>
+                <span class="sub">Newcomer Q&amp;A &middot; by GothamReader</span>
+              </div>
+              <span class="forum_stat">63</span>
+              <span class="forum_stat">2.7K</span>
+              <span class="forum_stat">1 hour ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">Discussion: where is the new DC universe heading?</div>
+                <span class="sub">News &middot; by DCNewsWatch</span>
+              </div>
+              <span class="forum_stat">94</span>
+              <span class="forum_stat">3.9K</span>
+              <span class="forum_stat">3 hours ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">Share your figure collection</div>
+                <span class="sub">General Discussion &middot; by WayneVault</span>
+              </div>
+              <span class="forum_stat">31</span>
+              <span class="forum_stat">1.1K</span>
+              <span class="forum_stat">5 hours ago</span>
+            </a>
+
+            <a href="#" class="forum_row">
+              <div>
+                <div class="topic_title">Which DC game is the best to play?</div>
+                <span class="sub">Game &middot; by ArkhamKnight</span>
+              </div>
+              <span class="forum_stat">27</span>
+              <span class="forum_stat">960</span>
+              <span class="forum_stat">Yesterday</span>
+            </a>
+          </div>
+
+          <nav class="pagination" aria-label="Forum pages">
+            <a href="#" class="page_btn">&lsaquo;</a>
+            <a href="#" class="page_btn page_active">1</a>
+            <a href="#" class="page_btn">2</a>
+            <a href="#" class="page_btn">3</a>
+            <a href="#" class="page_btn">&rsaquo;</a>
+          </nav>
+        </div>
+
+
+        <aside class="forum_sidebar">
+          <div class="panel sidebar_box">
+            <h3>RULES</h3>
+            <ol class="rules_list">
+              <li>Respect other members</li>
+              <li>Mark [Spoiler]</li>
+              <li>No copyright-infringing content</li>
+            </ol>
+            <a href="contact.html#contact-form" class="sidebar_link">Report a violation &raquo;</a>
+          </div>
+
+          <div class="panel sidebar_box">
+            <h3>TRENDING TAGS</h3>
+            <div class="pill_row">
+              <a href="#" class="pill">#batman</a>
+              <a href="#" class="pill">#joker</a>
+              <a href="#" class="pill">#spoiler</a>
+              <a href="#" class="pill">#cosplay</a>
+              <a href="#" class="pill">#fanart</a>
+            </div>
+          </div>
+
+          <div class="panel sidebar_box">
+            <h3>STATS</h3>
+            <p>Topics: 1,248</p>
+            <p>Members: 8,420</p>
+            <p>Online now: 134</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>

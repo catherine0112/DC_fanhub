@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DC Fan Hub — Create</title>
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+</head>
+<body>
+  <header id="site_header">
+    <div id="header_container">
+      <div class="header_left">
+        <a href="trang_chu.html" class="brand_link">
+          <span class="dc_logo">DC</span>
+          <span class="brand_text">FAN HUB</span>
+        </a>
+        <nav class="nav_item" aria-label="Main navigation">
+          <a href="characters.html">CHARACTERS</a>
+          <a href="movies.html">MOVIES</a>
+          <a href="forum.html">FORUM</a>
+          <a href="create.html" class="active">CREATE</a>
+        </nav>
+      </div>
+      <div class="header_right">
+        <a href="characters.html" class="button_search" title="Search characters" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </a>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">LOG IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">LOG IN</h3>
+            <div class="auth_field">
+              <label for="login-user">Email or Username</label>
+              <input type="text" id="login-user" name="login_user" class="comic_input" placeholder="Enter username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="login_pass" class="comic_input" placeholder="Enter password..." required>
+            </div>
+            <label class="auth_check" for="login-remember">
+              <input type="checkbox" id="login-remember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="submit" class="btn btn_red btn_full">LOG IN</button>
+          </form>
+        </details>
+        <details class="auth_dropdown" name="auth_menu">
+          <summary class="button_login">SIGN IN</summary>
+          <form class="auth_panel" action="#" method="post">
+            <h3 class="auth_title">SIGN IN</h3>
+            <div class="auth_field">
+              <label for="signup-user">Username</label>
+              <input type="text" id="signup-user" name="signup_user" class="comic_input" placeholder="Choose a username..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" name="signup_email" class="comic_input" placeholder="Enter your email..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-pass">Password</label>
+              <input type="password" id="signup-pass" name="signup_pass" class="comic_input" placeholder="Create password..." required>
+            </div>
+            <div class="auth_field">
+              <label for="signup-confirm">Confirm Password</label>
+              <input type="password" id="signup-confirm" name="signup_confirm" class="comic_input" placeholder="Repeat password..." required>
+            </div>
+            <button type="submit" class="btn btn_red btn_full">CREATE ACCOUNT</button>
+          </form>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+   
+    <section class="wrap section">
+      <div class="section_head">
+        <h1 class="title">CREATE</h1>
+        <a href="#" class="btn btn_red">+ POST ARTWORK</a>
+      </div>
+
+      <div class="pill_row" style="margin-bottom: 24px;">
+        <a href="#" class="pill pill_active">Fan art</a>
+        <a href="#" class="pill">Fanfic</a>
+        <a href="#" class="pill">Meme</a>
+        <a href="#" class="pill">Cosplay</a>
+        <a href="#" class="pill">Video / Edit</a>
+      </div>
+
+      <div class="panel feature_panel">
+        <img class="feature_media" src="assets/images/fanart/fanart of the month.jpg" alt="Neon Knight Beyond fan art">
+        <div class="feature_card_body">
+          <span class="badge_red">ARTWORK OF THE WEEK</span>
+          <h2>NEON KNIGHT BEYOND</h2>
+          <p class="sub">by NeoGotham &middot; &hearts; 428 likes</p>
+          <a href="#artwork-gallery" class="btn">VIEW ARTWORK</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="wrap" id="artwork-gallery">
+      <div class="filter_bar">
+        <div class="pill_row">
+          <a href="#artwork-gallery" class="pill pill_active">All characters</a>
+          <a href="#artwork-gallery" class="pill">Batman</a>
+          <a href="#artwork-gallery" class="pill">Joker</a>
+          <a href="#artwork-gallery" class="pill">Wonder Woman</a>
+        </div>
+        <select class="comic_select" aria-label="Sort artworks">
+          <option>Sort: Newest</option>
+          <option>Sort: Most Liked</option>
+          <option>Sort: Most Viewed</option>
+        </select>
+      </div>
+
+      <div class="grid_5">
+        <a href="#" class="card">
+          <img class="square" src="assets/images/fanart/fanart1.jpg" alt="The Dark Knight Ink">
+          <h3 class="cap">THE DARK KNIGHT INK</h3>
+          <span class="sub">InkGotham &middot; &hearts; 184</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/fanart/fanart2.jpg" alt="Catwoman Collage">
+          <h3 class="cap">CATWOMAN COLLAGE</h3>
+          <span class="sub">SelinaArt &middot; &hearts; 215</span>
+        </a>
+        <a href="#" class="card">
+          <img class="square" src="assets/images/fanart/fanart3.jpg" alt="Task Force X Chaos">
+          <h3 class="cap">TASK FORCE X CHAOS</h3>
+          <span class="sub">StarroDraw &middot; &hearts; 162</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/fanart/fanart4.jpg" alt="Shadow Over Gotham">
+          <h3 class="cap">SHADOW OVER GOTHAM</h3>
+          <span class="sub">NoirCapes &middot; &hearts; 249</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/fanart/fanart5.jpg" alt="Man of Steel vs Lobo">
+          <h3 class="cap">MAN OF STEEL VS LOBO</h3>
+          <span class="sub">CosmicInk &middot; &hearts; 310</span>
+        </a>
+        <a href="#" class="card">
+          <img class="square" src="assets/images/fanart/fanart6.jpg" alt="Peacemaker and Eagly">
+          <h3 class="cap">PEACEMAKER &amp; EAGLY</h3>
+          <span class="sub">DoveStudio &middot; &hearts; 198</span>
+        </a>
+        <a href="#" class="card">
+          <img class="poster" src="assets/images/fanart/fanart7.jpg" alt="Nightwing in the Rain">
+          <h3 class="cap">NIGHTWING IN THE RAIN</h3>
+          <span class="sub">BludhavenArt &middot; &hearts; 276</span>
+        </a>
+        <a href="#" class="card">
+          <img class="square" src="assets/images/fanart/fanart8.jpg" alt="The Batman Who Laughs">
+          <h3 class="cap">THE BATMAN WHO LAUGHS</h3>
+          <span class="sub">DarkMultiverse &middot; &hearts; 341</span>
+        </a>
+      </div>
+
+      <nav class="pagination" aria-label="Gallery pages">
+        <a href="#" class="page_btn">&lsaquo;</a>
+        <a href="#" class="page_btn page_active">1</a>
+        <a href="#" class="page_btn">2</a>
+        <a href="#" class="page_btn">3</a>
+        <a href="#" class="page_btn">&rsaquo;</a>
+      </nav>
+    </section>
+
+    
+    <section class="wrap section">
+      <div class="contest_banner">
+        <div>
+          <h2>THIS MONTH'S CONTEST</h2>
+          <p>Draw your favorite DC character in a classic comic style.</p>
+        </div>
+        <a href="#" class="btn btn_red">JOIN NOW</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site_footer">
+    <div class="footer_grid">
+      <div class="footer_about">
+        <h3>DC FAN HUB</h3>
+        <p>A fan-made, non-commercial website, not officially affiliated with DC or Warner Bros.</p>
+      </div>
+      <nav class="footer_col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="characters.html">Characters</a>
+        <a href="movies.html">Movies</a>
+        <a href="forum.html">Forum</a>
+        <a href="create.html">Create</a>
+      </nav>
+      <nav class="footer_col" aria-label="Support">
+        <h4>Support</h4>
+        <a href="contact.html#rules">Community rules</a>
+        <a href="contact.html#contact-form">Report a violation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer_bottom">
+      &copy; 2026 DC Fan Hub. DC and related characters are trademarks of their respective owners.
+    </div>
+  </footer>
+</body>
+</html>
